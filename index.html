@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cooking Helper — Welcome Guest</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Подключаем иконки Lucide для замков и поиска (или используем встроенные SVG) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="app-container">
+      <!-- ВЕРХНЯЯ ПАНЕЛЬ (HEADER) -->
+      <header class="header">
+        <div class="guest-badge-wrapper">
+          <span class="guest-text">Welcome Guest</span>
+          <span class="trial-badge">Trial Account (3 free tries left)</span>
+        </div>
+        <div class="auth-buttons">
+          <button class="btn btn-signin">Sign In</button>
+          <button class="btn btn-signup">Sign Up</button>
+        </div>
+      </header>
+
+      <!-- ОСНОВНОЙ КОНТЕНТ (GRID / HERO SECTION) -->
+      <main class="main-content">
+        <!-- ЛЕВАЯ КАРТОЧКА: Текст и описание -->
+        <div class="card card-left">
+          <h1 class="main-title">Cooking Helper</h1>
+          <p class="description-bold">
+            Type available ingredients or cravings and get realistic dish ideas
+            in seconds.
+          </p>
+          <p class="description-sub">
+            Sign up to keep your fridge stocked and track past recipes.
+          </p>
+          <div class="trial-hint">
+            <span class="clock-icon">⏱</span> Try it for free! (3 attempts
+            remaining)
+          </div>
+        </div>
+
+        <!-- ПРАВАЯ КАРТОЧКА: Иллюстрация (3D руки с вилкой и ножом) -->
+        <div class="card card-right">
+          <!-- Плейсхолдер 3D иллюстрации: в CSS сделан красивый фон, а внутри SVG или картинка -->
+          <div class="illustration-container">
+            <div class="illustration-3d">
+              <!-- Здесь может быть твоя картинка hands.png -->
+              <!-- А пока — стилизованный 3D-коллаж / SVG или эмодзи/иконка для визуализации -->
+              <div class="emoji-hands">🤝🍴</div>
+              <div class="fork-knife-visual">
+                <span class="hand-fork">✊🍴</span>
+                <span class="hand-knife">🔪✊</span>
+              </div>
+            </div>
+          </div>
+          <!-- Точки слайдера внизу справа -->
+          <div class="pagination-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+        </div>
+      </main>
+
+      <!-- НИЖНЯЯ ПАНЕЛЬ ВВОДА И ИКОНОК -->
+      <footer class="bottom-panel">
+        <!-- Кнопка поиска -->
+        <button class="btn-find">
+          <i class="fa-solid fa-magnifying-glass"></i> Find Dish
+        </button>
+
+        <!-- Поле ввода ингредиентов -->
+        <div class="input-wrapper">
+          <input
+            type="text"
+            placeholder="Enter ingredients (e.g. eggs, tomatoes, pasta)..."
+            class="ingredients-input"
+          />
+        </div>
+
+        <!-- Заблокированные фичи (Холодильник и История) -->
+        <div class="locked-features">
+          <!-- Холодильник -->
+          <div class="feature-item locked" title="Sign in to unlock Fridge">
+            <div class="icon-circle">
+              <i class="fa-solid fa-refrigerator"></i>
+              <!-- Иконка холодильника (или SVG) -->
+              <svg
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                stroke="currentColor"
+                stroke-width="2"
+                fill="none"
+              >
+                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                <line x1="5" y1="10" x2="19" y2="10"></line>
+                <line x1="9" y1="5" x2="9" y2="8"></line>
+                <line x1="9" y1="13" x2="9" y2="17"></line>
+              </svg>
+              <span class="lock-badge"><i class="fa-solid fa-lock"></i></span>
+            </div>
+            <span class="feature-label">Fridge</span>
+          </div>
+
+          <!-- История -->
+          <div class="feature-item locked" title="Sign in to unlock History">
+            <div class="icon-circle">
+              <!-- Иконка истории -->
+              <svg
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                stroke="currentColor"
+                stroke-width="2"
+                fill="none"
+              >
+                <path d="M12 8v4l3 3"></path>
+                <path d="M3.05 11a9 9 0 1 1 .5 4m-.5 5v-5h5"></path>
+              </svg>
+              <span class="lock-badge"><i class="fa-solid fa-lock"></i></span>
+            </div>
+            <span class="feature-label">History</span>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
